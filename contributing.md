@@ -1,19 +1,27 @@
 # Contribution Guidelines
 
+These guidelines are for [Awesome Craft Ethereum](https://github.com/EdisonTKPcom/Awesome-Craft-Ethereum).
+
 Please note that this project is released with a [Contributor Code of Conduct](code-of-conduct.md). By participating in this project you agree to abide by its terms.
 
 ## Adding an entry
 
 - Search previous suggestions before making a new one, to avoid duplicates.
-- The project must be open source, or clearly source-available with the licence noted in the description.
-- Use the format: `- [Name](https://example.com/or/github) - Short description.`
+- The project must be open source, or clearly source-available with the licence noted in the description, and have a public repository.
+- Use the format: `- [Name](https://github.com/owner/repo) - Short description.`
 - Keep descriptions short, start with a capital letter, and end with a period.
+- Descriptions should come from the project's own README or documentation, not from marketing posts, price talk or investment commentary.
+- Flag non-OSI, source-available, mixed-licence, Business Source License, archived or unmaintained projects in the description.
+- Flag official mirrors, and projects with no licence file, in the description.
+- Execution and consensus clients, developer frameworks, libraries, compilers, contract libraries, security tools, layer-2 stacks, wallets and indexers belong here. AMM and DEX protocol code belongs in Awesome Craft Web3. Prefer a short pointer, and a cross-reference, when Foundry, Hardhat, Solidity, Vyper, Safe, Blockscout, Otterscan or The Graph are already listed there.
+- Prefer a short pointer over a second full write-up when the project is already listed in another Awesome Craft list.
+- Do not add company logos or wordmarks to the banner or README artwork.
+- Do not add investment advice, price predictions, mixers or tumblers aimed at laundering, wallet drainers, MEV or sandwich-attack bots, scam or pump tools, cheats, piracy tools, DRM-bypass tools, or NSFW tools.
+- Security, static-analysis and fuzzing tools may be listed, and should be marked as review tooling rather than a complete audit.
 - Add the entry in alphabetical order within the right category.
 - For GitHub-hosted projects, include a live shields.io star badge after the description, matching existing entries.
 - Make one pull request per suggestion.
 - Check your spelling and grammar, and remove trailing whitespace.
-- Do not present entries as investment, trading or yield advice.
-- Flag source-available, fair-code, BUSL or undeclared licences in the description.
 
 ## Updating the list
 

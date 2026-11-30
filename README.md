@@ -120,7 +120,7 @@ These badge counts are ESTIMATE tallies of the SPDX identifier recorded for each
 Ethereum execution-layer clients. Running a node can put funds and operational time at risk; this is not a hosted node service.
 
 
-- [Besu](https://github.com/hyperledger/besu) - An enterprise-grade Java Ethereum execution client, under the Hyperledger project and licensed Apache-2.0. ![Stars](https://img.shields.io/github/stars/hyperledger/besu?style=flat-square&label=%E2%AD%90)
+- [Besu](https://github.com/besu-eth/besu) - An enterprise-grade Java Ethereum execution client, under the Hyperledger project and licensed Apache-2.0. ![Stars](https://img.shields.io/github/stars/besu-eth/besu?style=flat-square&label=%E2%AD%90)
 - [Erigon](https://github.com/erigontech/erigon) - An efficiency-oriented Ethereum execution client, formerly ledgerwatch/erigon. ![Stars](https://img.shields.io/github/stars/erigontech/erigon?style=flat-square&label=%E2%AD%90)
 - [go-ethereum](https://github.com/ethereum/go-ethereum) - The Go execution-layer implementation of the Ethereum protocol, commonly called Geth. The README licenses library code outside cmd as LGPL-3.0 and binaries inside cmd as GPL-3.0. ![Stars](https://img.shields.io/github/stars/ethereum/go-ethereum?style=flat-square&label=%E2%AD%90)
 - [Nethermind](https://github.com/NethermindEth/nethermind) - A high-performance Ethereum execution client built on .NET, with fast sync, high-throughput JSON-RPC and a plugin system. The README licenses the project under LGPL-3.0 and also points to additional terms. ![Stars](https://img.shields.io/github/stars/NethermindEth/nethermind?style=flat-square&label=%E2%AD%90)
@@ -135,7 +135,7 @@ Ethereum consensus-layer (proof-of-stake) clients. Running a validator can put r
 - [Lodestar](https://github.com/ChainSafe/lodestar) - An Ethereum consensus client for the Zig and TypeScript ecosystem, maintained by ChainSafe. ![Stars](https://img.shields.io/github/stars/ChainSafe/lodestar?style=flat-square&label=%E2%AD%90)
 - [Nimbus](https://github.com/status-im/nimbus-eth2) - An efficient Ethereum consensus-layer client, optimised for embedded and resource-restricted devices as well as servers and desktops. Dual-licensed MIT or Apache-2.0. ![Stars](https://img.shields.io/github/stars/status-im/nimbus-eth2?style=flat-square&label=%E2%AD%90)
 - [Prysm](https://github.com/OffchainLabs/prysm) - A Go implementation of the Ethereum consensus specification, developed by Offchain Labs (formerly prysmaticlabs/prysm). The repository is under GPL-3.0; the README also points to terms of use. ![Stars](https://img.shields.io/github/stars/OffchainLabs/prysm?style=flat-square&label=%E2%AD%90)
-- [Teku](https://github.com/Consensys/teku) - An open-source Ethereum consensus client written in Java. ![Stars](https://img.shields.io/github/stars/Consensys/teku?style=flat-square&label=%E2%AD%90)
+- [Teku](https://github.com/Consensys-Incorporated/teku) - An open-source Ethereum consensus client written in Java. ![Stars](https://img.shields.io/github/stars/Consensys-Incorporated/teku?style=flat-square&label=%E2%AD%90)
 
 ## Dev frameworks
 
@@ -154,7 +154,7 @@ Client libraries for talking to Ethereum nodes and contracts from Rust, JavaScri
 - [Alloy](https://github.com/alloy-rs/alloy) - A Rust library for connecting applications to blockchains, written as a ground-up rewrite of ethers-rs. Dual-licensed MIT or Apache-2.0. ![Stars](https://img.shields.io/github/stars/alloy-rs/alloy?style=flat-square&label=%E2%AD%90)
 - [ethers.js](https://github.com/ethers-io/ethers.js) - A complete Ethereum library and wallet implementation in JavaScript. ![Stars](https://img.shields.io/github/stars/ethers-io/ethers.js?style=flat-square&label=%E2%AD%90)
 - [viem](https://github.com/wevm/viem) - A TypeScript interface for Ethereum. The package licence file is MIT. ![Stars](https://img.shields.io/github/stars/wevm/viem?style=flat-square&label=%E2%AD%90)
-- [web3.py](https://github.com/ethereum/web3.py) - A Python interface for interacting with the Ethereum network and ecosystem. ![Stars](https://img.shields.io/github/stars/ethereum/web3.py?style=flat-square&label=%E2%AD%90)
+- [web3.py](https://github.com/ApeWorX/web3.py) - A Python interface for interacting with the Ethereum network and ecosystem. ![Stars](https://img.shields.io/github/stars/ApeWorX/web3.py?style=flat-square&label=%E2%AD%90)
 
 ## Smart-contract libraries
 
@@ -163,14 +163,14 @@ Reusable contract libraries. They are not a substitute for an audit of your own 
 
 - [OpenZeppelin Contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) - A library for secure smart-contract development, including reusable contracts for tokens, access control and related patterns. This is library code, not a substitute for an audit of your own system. ![Stars](https://img.shields.io/github/stars/OpenZeppelin/openzeppelin-contracts?style=flat-square&label=%E2%AD%90)
 - [Solady](https://github.com/Vectorized/solady) - Gas-optimised Solidity snippets. ![Stars](https://img.shields.io/github/stars/Vectorized/solady?style=flat-square&label=%E2%AD%90)
-- [Solmate](https://github.com/transmissions11/solmate) - Modern, opinionated and gas-optimised building blocks for smart-contract development. The repository licence depends on the file; contracts checked in this snapshot use AGPL-3.0-only. This snapshot last saw a push on 2025-07-21. ![Stars](https://img.shields.io/github/stars/transmissions11/solmate?style=flat-square&label=%E2%AD%90)
+- [Solmate](https://github.com/transmissions11/solmate) - Modern, opinionated and gas-optimised building blocks for smart-contract development. The repository licence depends on the file; contracts checked in this snapshot use AGPL-3.0-only. This snapshot last saw a push on 2025-07-21. Stale: last push 2025-07-21, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/transmissions11/solmate?style=flat-square&label=%E2%AD%90)
 
 ## Compilers and languages
 
 The Solidity and Vyper compilers. Both are also listed in Awesome Craft Web3.
 
 
-- [Solidity](https://github.com/ethereum/solidity) - The Solidity smart-contract programming language and its compiler, solc. Also listed in Awesome Craft Web3. ![Stars](https://img.shields.io/github/stars/ethereum/solidity?style=flat-square&label=%E2%AD%90)
+- [Solidity](https://github.com/argotorg/solidity) - The Solidity smart-contract programming language and its compiler, solc. Also listed in Awesome Craft Web3. ![Stars](https://img.shields.io/github/stars/argotorg/solidity?style=flat-square&label=%E2%AD%90)
 - [Vyper](https://github.com/vyperlang/vyper) - A Python-like smart-contract language and compiler for the EVM. Also listed in Awesome Craft Web3. ![Stars](https://img.shields.io/github/stars/vyperlang/vyper?style=flat-square&label=%E2%AD%90)
 
 ## Security and audit tools
